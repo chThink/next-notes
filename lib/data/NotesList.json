@@ -1,0 +1,308 @@
+{
+  "notes": [
+    {
+      "id": 26,
+      "title": "",
+      "text": "",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": false,
+      "isRecent": true,
+      "createdAt": "2026-01-04T21:11:59.294Z",
+      "updatedAt": "2026-01-04T21:12:34.041Z",
+      "lastUpdated": "Agora",
+      "isDeleted": true,
+      "isArchived": false
+    },
+    {
+      "id": 25,
+      "title": "Nova nota testando componentes",
+      "text": "A\nB\nC\nD\nE\nF",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": false,
+      "isRecent": true,
+      "createdAt": "2026-01-04T20:39:48.787Z",
+      "updatedAt": "2026-01-04T21:12:37.335Z",
+      "lastUpdated": "Agora",
+      "isDeleted": true,
+      "isArchived": false
+    },
+    {
+      "id": 24,
+      "title": "teste",
+      "text": "",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": true,
+      "isRecent": true,
+      "createdAt": "2026-01-03T19:41:25.055Z",
+      "updatedAt": "2026-01-04T20:59:30.023Z",
+      "lastUpdated": "Agora",
+      "isDeleted": true,
+      "isArchived": false
+    },
+    {
+      "id": 18,
+      "title": "TENTEI IMPLEMENTAR AUTO SAVIng",
+      "text": "",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": true,
+      "isRecent": true,
+      "createdAt": "2026-01-03T15:11:14.496Z",
+      "updatedAt": "2026-01-04T21:12:39.603Z",
+      "lastUpdated": "Agora",
+      "isDeleted": true,
+      "isArchived": false
+    },
+    {
+      "id": 17,
+      "title": "teste de autosaving",
+      "text": "conteudo sendo salvo e lapidado ",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": false,
+      "isRecent": true,
+      "createdAt": "2026-01-03T14:58:14.379Z",
+      "updatedAt": "2026-01-04T21:12:41.199Z",
+      "lastUpdated": "Agora",
+      "isDeleted": true,
+      "isArchived": false
+    },
+    {
+      "id": 11,
+      "title": "Nova nota",
+      "text": "pode digitar \nquue conseguimos notar\na presença intelectual \nde um ser pensante\n\n",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": false,
+      "isRecent": true,
+      "createdAt": "2026-01-03T14:15:19.423Z",
+      "updatedAt": "2026-01-04T21:13:51.624Z",
+      "lastUpdated": "Agora",
+      "isDeleted": true,
+      "isArchived": false
+    },
+    {
+      "id": 10,
+      "title": "Lista de Comprar Amazon",
+      "text": "- Caderno\n- Lapis\n- Caneta\n- Apontador\n\n",
+      "preview": "",
+      "tags": [],
+      "folder": [
+        "trash"
+      ],
+      "isFavorite": false,
+      "isRecent": true,
+      "createdAt": "2026-01-03T14:07:35.476Z",
+      "updatedAt": "2026-01-04T21:12:47.288Z",
+      "lastUpdated": "Agora",
+      "isArchived": false,
+      "isDeleted": true
+    },
+    {
+      "id": 1,
+      "title": "Reunião com equipe",
+      "lastUpdated": "Agora",
+      "createdAt": "Hoje, 09:00",
+      "tags": [],
+      "preview": "Discutir novos projetos e prazos...",
+      "pinned": true,
+      "text": "Aqui estão as notas completas da reunião com a equipe onde discutimos novos projetos e prazos...",
+      "isFavorite": true,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": true,
+      "isArchived": false,
+      "isDeleted": false,
+      "archived": true,
+      "updatedAt": "2026-01-05T16:07:15.273Z"
+    },
+    {
+      "id": 2,
+      "title": "Lista de compras",
+      "lastUpdated": "Agora",
+      "createdAt": "Ontem, 08:00",
+      "tags": [
+        "teste4"
+      ],
+      "preview": "Leite, pão, ovos, frutas...",
+      "pinned": false,
+      "text": "Aqui está a lista completa de compras: Leite, pão, ovos, frutas, vegetais, carne, arroz, feijão...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "updatedAt": "2026-01-05T16:12:24.449Z"
+    },
+    {
+      "id": 3,
+      "title": "Ideias para app",
+      "lastUpdated": "Agora",
+      "createdAt": "14 Jan",
+      "tags": [
+        "Trabalho"
+      ],
+      "preview": "Novas funcionalidades a implementar...",
+      "pinned": true,
+      "text": "Aqui estão as ideias completas para o novo app: Novas funcionalidades a implementar incluem integração com redes sociais, notificações push, e um sistema de recompensas...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "updatedAt": "2026-01-05T16:07:34.976Z"
+    },
+    {
+      "id": 4,
+      "title": "Notas de estudo",
+      "lastUpdated": "Agora",
+      "createdAt": "12 Jan",
+      "tags": [
+        "Trabalho",
+        "Pessoal",
+        "Importante"
+      ],
+      "preview": "Conceitos importantes de React...",
+      "pinned": false,
+      "text": "Aqui estão as notas completas de estudo sobre React: Conceitos importantes incluem componentes, estado, props, ciclo de vida, hooks...",
+      "isFavorite": true,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "archived": false,
+      "updatedAt": "2026-01-05T13:49:32.866Z"
+    },
+    {
+      "id": 5,
+      "title": "Planejamento mensal",
+      "lastUpdated": "Agora",
+      "createdAt": "9 Jan",
+      "tags": [
+        "Trabalho"
+      ],
+      "preview": "Metas e objetivos para o mês...",
+      "pinned": false,
+      "text": "Aqui está o planejamento mensal completo com metas e objetivos para o mês: Aumentar as vendas em 10%, lançar a nova campanha de marketing, melhorar a satisfação do cliente...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "archived": true,
+      "updatedAt": "2026-01-03T19:43:55.931Z"
+    },
+    {
+      "id": 6,
+      "title": "Receitas para testar",
+      "lastUpdated": "Agora",
+      "createdAt": "7 Jan",
+      "tags": [
+        "Pessoal"
+      ],
+      "preview": "Bolo de chocolate, lasanha...",
+      "pinned": false,
+      "text": "Aqui estão as receitas completas para testar: Bolo de chocolate com cobertura de ganache, lasanha à bolonhesa, salada Caesar...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "updatedAt": "2026-01-03T19:43:56.281Z",
+      "archived": true
+    },
+    {
+      "id": 7,
+      "title": "Feedback do projeto",
+      "lastUpdated": "Agora",
+      "createdAt": "4 Jan",
+      "tags": [
+        "Trabalho",
+        "Importante"
+      ],
+      "preview": "Pontos de melhoria identificados...",
+      "pinned": true,
+      "text": "Aqui está o feedback completo do projeto com pontos de melhoria identificados: Melhorar a comunicação entre equipes, otimizar o processo de desenvolvimento, aumentar os testes de qualidade...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "updatedAt": "2026-01-03T19:43:56.471Z"
+    },
+    {
+      "id": 8,
+      "title": "Diário pessoal",
+      "lastUpdated": "Agora",
+      "createdAt": "31 Dec",
+      "tags": [
+        "Pessoal"
+      ],
+      "preview": "Reflexões sobre o ano que passou...",
+      "pinned": false,
+      "text": "Aqui está o diário pessoal completo com reflexões sobre o ano que passou: Foi um ano desafiador, mas cheio de aprendizados e conquistas. Estou grato por todas as experiências vividas...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "updatedAt": "2026-01-03T19:43:56.694Z"
+    },
+    {
+      "id": 9,
+      "title": "TESTE GABY",
+      "lastUpdated": "Agora",
+      "createdAt": "31 Dec",
+      "tags": [
+        "Pessoal"
+      ],
+      "preview": "Reflexões sobre o ano que passou...",
+      "pinned": false,
+      "text": "Aqui está o diário pessoal completo com reflexões sobre o ano que passou: Foi um ano desafiador, mas cheio de aprendizados e conquistas. Estou grato por todas as experiências vividas...",
+      "isFavorite": false,
+      "folder": [
+        "all-notes"
+      ],
+      "isRecent": false,
+      "isArchived": false,
+      "isDeleted": false,
+      "updatedAt": "2026-01-03T19:43:57.388Z"
+    }
+  ]
+}

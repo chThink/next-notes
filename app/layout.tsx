@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { SelectedFolderProvider } from "@/context/SelectedFolderContext";
+import { SelectedNoteProvider } from "@/context/SelectedNoteContext";
+import { NotesListProvider } from "@/context/NotesListContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,12 +26,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
+    <NotesListProvider>
+      <SelectedNoteProvider>
+        <SelectedFolderProvider>
+          <html lang="en">
+            <body
+              className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+            >
+              {children}
+            </body>
+          </html>
+        </SelectedFolderProvider>
+      </SelectedNoteProvider>
+    </NotesListProvider>
   );
 }
